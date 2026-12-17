@@ -4,6 +4,10 @@ url: "https://ohfog.com"
 baseurl: ""
 lang: "en-US"
 timezone: "America/New_York"
+logo: /assets/images/ohfog-social.png
+
+twitter:
+  card: summary
 
 permalink: /:year/:month/:day/:title/
 
@@ -16,6 +20,10 @@ plugins:
   - jekyll-seo-tag
 
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/ohfog-social.png
   - scope:
       path: ""
       type: posts
